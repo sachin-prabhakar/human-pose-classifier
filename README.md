@@ -49,9 +49,9 @@ human-pose-classifier/
 
 ### Installation
 
-1. **Clone the repository** (if not already done):
+1. **Clone the repository**:
 ```bash
-git clone <repository-url>
+git clone https://github.com/sachin-prabhakar/human-pose-classifier.git
 cd human-pose-classifier
 ```
 
@@ -75,7 +75,7 @@ python -m ipykernel install --user --name=human-pose-classifier --display-name="
 
 **Option 1: Using Jupyter Notebook**
 ```bash
-# Activate virtual environment
+# Activate virtual environment (if not already active)
 source venv/bin/activate  # On Windows: venv\Scripts\activate
 
 # Start Jupyter Notebook
@@ -95,19 +95,21 @@ deactivate
 
 ## Key Features
 
-- Transfer learning with MobileNetV2
-- Data augmentation for robust training
-- Class weight balancing for imbalanced dataset
-- Comprehensive evaluation with confusion matrices
-- Real-world testing on external images
+- **Transfer Learning**: MobileNetV2 pre-trained on ImageNet
+- **Data Augmentation**: Rotation, flipping, brightness adjustment for robust training
+- **Class Balancing**: Automatic weight computation for imbalanced dataset
+- **Two-Phase Training**: Frozen base model + fine-tuning approach
+- **Comprehensive Evaluation**: Confusion matrices, F1-scores, and accuracy metrics
+- **Real-world Testing**: External image validation
 
 ## Technologies Used
 
-- TensorFlow/Keras
-- MobileNetV2
-- Data Augmentation
-- Transfer Learning
-- Image Classification
+- **TensorFlow/Keras**: Deep learning framework
+- **MobileNetV2**: Efficient CNN architecture for mobile deployment
+- **Scikit-learn**: Model evaluation and metrics
+- **Pandas/NumPy**: Data manipulation and numerical computing
+- **Matplotlib/Seaborn**: Data visualization and plotting
+- **PIL (Pillow)**: Image processing and manipulation
 
 ## Troubleshooting
 
